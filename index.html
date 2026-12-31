@@ -1,0 +1,1286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Hindi baby boy and girl names with meanings in Hindi and English. Search by first letter, rashi letter or meaning, listen to pronunciation, shortlist favourites and share on WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>Hindi Baby Names with Meanings — Boy &amp; Girl Names in Hindi and English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff8f3; --surface:#ffffff; --ink:#35202b; --muted:#7d5f6c;
+  --rani:#a4133c; --rani-soft:#fde7ee; --marigold:#d97706; --amber-soft:#fff0d6;
+  --teal:#0b6e6b; --teal-soft:#dff2f0; --line:#f0d9de; --shadow:0 10px 30px rgba(164,19,60,.10);
+  --boy:#0b6e6b; --girl:#a4133c;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#1d1218; --surface:#2a1a22; --ink:#f8e9ee; --muted:#cda9b5;
+    --rani:#ff7aa2; --rani-soft:#452232; --marigold:#ffb04d; --amber-soft:#453114;
+    --teal:#4fd1c5; --teal-soft:#173d3b; --line:#4a2f3c; --shadow:0 10px 30px rgba(0,0,0,.35);
+    --boy:#4fd1c5; --girl:#ff7aa2;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hind",system-ui,sans-serif;line-height:1.55;
+  padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 8px)}
+h1,h2,h3{font-family:"Baloo 2","Hind",sans-serif;line-height:1.15;margin:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+
+/* ---------- Hero ---------- */
+.hero{padding:34px 0 8px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(2rem,5.2vw,3.4rem);font-weight:800}
+.hero h1 .hi{display:block;color:var(--rani);font-size:.72em;margin-top:4px}
+.hero p.lead{font-size:1.08rem;color:var(--muted);max-width:34rem;margin:14px 0 20px}
+.hero-img{width:100%;height:auto;display:block;border-radius:170px 170px 26px 26px;box-shadow:var(--shadow);border:4px solid var(--surface)}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;padding:0;list-style:none}
+.stats li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-weight:600;font-size:.95rem}
+.stats b{color:var(--rani)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 22px;min-height:48px;
+  font-weight:700;font-size:1rem;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--rani);color:#fff;box-shadow:0 8px 20px rgba(164,19,60,.30)}
+@media (prefers-color-scheme:dark){.btn-primary{color:#2a0e18}}
+.btn-ghost{background:var(--surface);color:var(--ink);border:2px solid var(--line)}
+
+/* ---------- Toolbar ---------- */
+.toolbar{position:sticky;top:0;z-index:30;background:var(--bg);padding:14px 0 10px;border-bottom:1px solid var(--line);margin-top:22px}
+.search-row{display:flex;gap:10px;flex-wrap:wrap}
+.search-box{flex:1 1 260px;display:flex;align-items:center;gap:10px;background:var(--surface);border:2px solid var(--line);
+  border-radius:999px;padding:0 18px;min-height:52px}
+.search-box:focus-within{border-color:var(--rani)}
+.search-box svg{flex:none;color:var(--muted)}
+.search-box input{flex:1;border:0;background:none;outline:none;font-size:1.05rem;min-width:0}
+.seg{display:flex;background:var(--surface);border:2px solid var(--line);border-radius:999px;padding:4px;gap:4px}
+.seg button{border:0;background:none;border-radius:999px;padding:9px 20px;min-height:42px;font-weight:700;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--rani);color:#fff}
+@media (prefers-color-scheme:dark){.seg button[aria-pressed="true"]{color:#2a0e18}}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:2px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 15px;min-height:40px;
+  font-weight:600;font-size:.95rem}
+.chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+@media (prefers-color-scheme:dark){.chip[aria-pressed="true"]{color:#0b2422}}
+.letters{margin-top:10px}
+.letters .chip{padding:6px 4px;min-width:48px;text-align:center;font-family:"Baloo 2",sans-serif;line-height:1.15}
+.letters .chip small{display:block;font-family:"Hind",sans-serif;font-size:.72rem;font-weight:600;opacity:.75}
+.letters .chip.all{width:auto;padding:7px 16px;font-family:"Hind",sans-serif}
+.filter-note{color:var(--muted);font-size:.95rem;margin:12px 2px 0}
+.filter-note b{color:var(--ink)}
+.clear-btn{background:none;border:0;color:var(--rani);font-weight:700;text-decoration:underline;padding:6px 4px;min-height:36px}
+
+/* ---------- Cards ---------- */
+.section{padding:30px 0 6px}
+.section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800}
+.section .sub{color:var(--muted);margin:8px 0 0;max-width:44rem}
+.sort-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.sort-row label{font-weight:600}
+.sort-row select{background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:9px 12px;min-height:44px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:16px;margin-top:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:6px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--marigold)}
+.card.boy::before{background:var(--teal)}
+.card.girl::before{background:var(--rani)}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-top:4px}
+.card h3{font-size:1.65rem;font-weight:800}
+.card .hindi{font-size:1.25rem;font-weight:700;color:var(--marigold)}
+.badge{flex:none;font-size:.8rem;font-weight:700;border-radius:999px;padding:4px 12px;margin-top:6px}
+.badge.boy{background:var(--teal-soft);color:var(--boy)}
+.badge.girl{background:var(--rani-soft);color:var(--girl)}
+.meaning-en{margin:6px 0 0;font-size:1.02rem}
+.meaning-hi{margin:0;color:var(--muted)}
+.theme-tag{align-self:flex-start;background:var(--amber-soft);color:var(--marigold);font-size:.82rem;font-weight:700;
+  border-radius:999px;padding:3px 12px;margin-top:8px}
+.card-actions{display:flex;gap:8px;margin-top:auto;padding-top:14px;flex-wrap:wrap}
+.icon-btn{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--line);background:none;border-radius:999px;
+  padding:8px 14px;min-height:42px;font-weight:700;font-size:.92rem}
+.icon-btn svg{width:18px;height:18px;flex:none}
+.icon-btn.fav[aria-pressed="true"]{background:var(--rani-soft);border-color:var(--rani);color:var(--rani)}
+.icon-btn.wa{border-color:#25d366;color:#128c4a}
+@media (prefers-color-scheme:dark){.icon-btn.wa{color:#4be38a}}
+.empty{background:var(--surface);border:2px dashed var(--line);border-radius:22px;padding:36px 22px;text-align:center;margin-top:18px}
+.empty h3{font-size:1.35rem;margin-bottom:6px}
+.empty p{color:var(--muted);margin:0 auto 16px;max-width:30rem}
+.more-row{text-align:center;margin:26px 0 6px}
+
+/* ---------- Rashi ---------- */
+.rashi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:18px}
+.rashi-btn{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px;text-align:left;min-height:64px}
+.rashi-btn b{font-family:"Baloo 2",sans-serif;font-size:1.1rem;display:block}
+.rashi-btn span{color:var(--muted);font-size:.9rem}
+.rashi-btn[aria-pressed="true"]{border-color:var(--rani);background:var(--rani-soft)}
+.rashi-panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:16px;box-shadow:var(--shadow)}
+.rashi-panel h3{font-size:1.35rem}
+.rashi-panel p{color:var(--muted);margin:8px 0 0}
+.syllables{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.syllables span{background:var(--amber-soft);color:var(--marigold);font-weight:700;border-radius:10px;padding:6px 14px}
+
+/* ---------- FAQ / footer ---------- */
+.faq{margin-top:18px;display:grid;gap:12px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:4px 20px}
+.faq summary{font-weight:700;font-family:"Baloo 2",sans-serif;font-size:1.08rem;padding:14px 0;cursor:pointer;min-height:44px}
+.faq p{color:var(--muted);margin:0 0 16px}
+footer{margin-top:44px;border-top:1px solid var(--line);padding:26px 0 10px;color:var(--muted);font-size:.95rem}
+footer .more{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}
+footer a.more-link{display:inline-flex;align-items:center;min-height:44px;background:var(--surface);border:2px solid var(--line);
+  border-radius:999px;padding:8px 18px;font-weight:700;color:var(--ink);text-decoration:none}
+
+/* ---------- Shortlist bar & toast ---------- */
+.shortlist-bar{position:fixed;left:12px;right:12px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 12px);
+  z-index:40;background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 12px 10px 22px;
+  display:none;align-items:center;gap:10px;box-shadow:0 14px 34px rgba(0,0,0,.30);max-width:640px;margin:0 auto}
+.shortlist-bar.show{display:flex}
+.shortlist-bar .count{font-weight:700;flex:1;min-width:0}
+.shortlist-bar button{border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;background:var(--bg);color:var(--ink)}
+.shortlist-bar button.wa{background:#25d366;color:#08351a}
+.toast{position:fixed;left:50%;transform:translate(-50%,20px);bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 86px);
+  background:var(--teal);color:#fff;font-weight:700;border-radius:999px;padding:12px 24px;z-index:50;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;max-width:90vw;text-align:center}
+@media (prefers-color-scheme:dark){.toast{color:#0b2422}}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:900px){
+  .toolbar{position:static}
+}
+@media (max-width:760px){
+  .hero{padding-top:22px}
+  .hero-grid{grid-template-columns:1fr;gap:22px}
+  .hero-img{max-height:340px;object-fit:cover;object-position:center 30%}
+  .seg{flex:1}.seg button{flex:1;padding:9px 8px}
+  .shortlist-bar{border-radius:24px;flex-wrap:wrap;padding:14px}
+  .shortlist-bar .count{flex:1 1 100%;text-align:center}
+  .shortlist-bar button{flex:1}
+  .toast{bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 176px)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.toast{transition:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <h1>Hindi Baby Names with Meanings
+          <span class="hi" lang="hi">हिंदी बच्चे के नाम अर्थ सहित</span>
+        </h1>
+        <p class="lead">Beautiful Hindi names for your baby boy or girl — every name with its meaning in
+          English and Hindi. Search by first letter, by meaning, or by your baby&rsquo;s rashi letter,
+          listen to how it sounds, and share your shortlist with family on WhatsApp.</p>
+        <ul class="stats">
+          <li><b id="stat-total">471</b> names in total, A–Z</li>
+          <li><b id="stat-boy">–</b> boy names</li>
+          <li><b id="stat-girl">–</b> girl names</li>
+          <li>Meanings in <b>Hindi + English</b></li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#names">Browse names</a>
+          <button class="btn btn-ghost" id="surprise-btn" type="button">Surprise me with a name</button>
+        </div>
+      </div>
+      <img class="hero-img" src="assets/hero.webp" width="1792" height="1344"
+           alt="Illustration of Indian parents in festive clothes holding their newborn baby, surrounded by marigold flowers and diya lamps">
+    </div>
+  </section>
+
+  <!-- Toolbar -->
+  <div class="toolbar" id="names">
+    <div class="search-row">
+      <label class="search-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="search" type="search" placeholder="Search name or meaning… e.g. Aarav, आरव, light, प्रकाश" aria-label="Search by name or meaning">
+      </label>
+      <div class="seg" role="group" aria-label="Boy or girl">
+        <button type="button" data-gender="all" aria-pressed="true">All</button>
+        <button type="button" data-gender="boy" aria-pressed="false">Boy</button>
+        <button type="button" data-gender="girl" aria-pressed="false">Girl</button>
+      </div>
+    </div>
+    <div class="chip-row" id="theme-row" role="group" aria-label="Meaning theme"></div>
+    <div class="chip-row letters" id="letter-row" role="group" aria-label="First letter"></div>
+    <p class="filter-note" id="filter-note" aria-live="polite"></p>
+  </div>
+
+  <!-- Results -->
+  <section class="section" aria-labelledby="results-h">
+    <h2 id="results-h">Names for your baby</h2>
+    <div class="sort-row">
+      <label for="sort">Sort by</label>
+      <select id="sort">
+        <option value="az">Name A–Z</option>
+        <option value="short">Shortest name first</option>
+        <option value="long">Longest name first</option>
+      </select>
+      <button class="chip" id="fav-only" type="button" aria-pressed="false">My shortlist only</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <h3>No names found</h3>
+      <p id="empty-text">Try a different letter, meaning or spelling.</p>
+      <button class="btn btn-primary" id="empty-clear" type="button">Show all names</button>
+    </div>
+    <div class="more-row">
+      <button class="btn btn-ghost" id="more-btn" type="button" hidden>Show more names</button>
+    </div>
+  </section>
+
+  <!-- Rashi helper -->
+  <section class="section" aria-labelledby="rashi-h">
+    <h2 id="rashi-h">Name by rashi letter <span lang="hi">· राशि के अनुसार नाम</span></h2>
+    <p class="sub">In many families, a baby&rsquo;s name begins with a letter from their janma rashi (moon sign).
+      Pick the rashi to see its starting sounds, then tap a letter to see matching names.</p>
+    <div class="rashi-grid" id="rashi-grid"></div>
+    <div class="rashi-panel" id="rashi-panel" hidden></div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" aria-labelledby="faq-h">
+    <h2 id="faq-h">Choosing a name — common questions</h2>
+    <div class="faq">
+      <details>
+        <summary>How do I pick a name by first letter?</summary>
+        <p>Tap any letter from A to Z above the names. You can combine it with Boy or Girl and with a
+          meaning theme — for example, girl names starting with A that mean light. You can also type a
+          Hindi letter like अ or क in the search box.</p>
+      </details>
+      <details>
+        <summary>What is a rashi name letter?</summary>
+        <p>At the namkaran ceremony, many families choose a name starting with one of the sounds linked to
+          the baby&rsquo;s janma nakshatra and rashi — for example, Mesha rashi names often start with A, Cha or La.
+          Use the rashi helper above to see the sounds for each rashi. It is a family tradition, not a rule —
+          the final choice is always yours.</p>
+      </details>
+      <details>
+        <summary>Modern or traditional — which is better?</summary>
+        <p>Both are lovely. Traditional names like Krishna, Lakshmi or Meera carry stories and blessings.
+          Modern names like Kiara, Vivaan or Myra are short and easy to say in every language. Use the
+          &ldquo;Modern&rdquo; theme filter to see newer names, and tap the speaker button to hear how a name sounds.</p>
+      </details>
+      <details>
+        <summary>How do I share names with family?</summary>
+        <p>Tap the heart on any name to add it to your shortlist. When you are ready, tap WhatsApp in the
+          bar at the bottom to send the whole shortlist — with meanings — to family and friends for their vote.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer>
+    <p>Meanings shown are the commonly accepted traditional meanings. Some names have more than one
+      meaning across regions and languages, so do confirm with family elders before the namkaran.</p>
+    <p><strong>More for parents</strong></p>
+    <div class="more">
+      <a class="more-link" href="https://rp741.github.io/hindi-worksheet-maker" target="_blank" rel="noopener">Hindi Worksheet Maker</a>
+      <a class="more-link" href="https://chhapaak-piku.pages.dev/" target="_blank" rel="noopener">Chhapaak Piku — Hindi Kids Rhymes</a>
+    </div>
+  </footer>
+</main>
+
+<div class="shortlist-bar" id="shortlist-bar" role="region" aria-label="Your shortlist">
+  <span class="count" id="shortlist-count"></span>
+  <button type="button" id="shortlist-view">View</button>
+  <button type="button" class="wa" id="shortlist-wa">WhatsApp</button>
+  <button type="button" id="shortlist-copy">Copy</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* name, hindi, gender (b/g), meaning EN, meaning HI, theme */
+var NAMES = [
+["Aadhya", "आद्या", "g", "The first one; Goddess Durga", "प्रथम; देवी दुर्गा", "divine"],
+["Aanya", "आन्या", "g", "Grace, favour", "कृपा, अनुग्रह", "peace"],
+["Aarav", "आरव", "b", "Peaceful sound", "शांत ध्वनि", "peace"],
+["Aarohi", "आरोही", "g", "Ascending musical note", "आरोह, चढ़ती हुई धुन", "modern"],
+["Abhay", "अभय", "b", "Fearless", "निर्भय", "strength"],
+["Aditya", "आदित्य", "b", "The sun", "सूर्य", "light"],
+["Advait", "अद्वैत", "b", "Unique, non-dual", "अद्वितीय", "wisdom"],
+["Advika", "अद्विका", "g", "Unique, one of a kind", "अद्वितीय", "modern"],
+["Agastya", "अगस्त्य", "b", "Great sage Agastya", "महर्षि अगस्त्य", "wisdom"],
+["Aisha", "आयशा", "g", "Living, prosperous", "जीवंत, समृद्ध", "peace"],
+["Akanksha", "आकांक्षा", "g", "Desire, wish", "इच्छा, आकांक्षा", "modern"],
+["Akash", "आकाश", "b", "Sky", "आकाश", "nature"],
+["Aman", "अमन", "b", "Peace", "शांति", "peace"],
+["Amrita", "अमृता", "g", "Nectar of immortality", "अमृत", "divine"],
+["Ananya", "अनन्या", "g", "Unique, unmatched", "अद्वितीय, बेजोड़", "modern"],
+["Anika", "अनिका", "g", "Grace; Goddess Durga", "कृपा; देवी दुर्गा", "divine"],
+["Ansh", "अंश", "b", "Part, portion", "अंश, भाग", "modern"],
+["Arjun", "अर्जुन", "b", "Bright; hero of the Mahabharata", "उज्ज्वल; महाभारत के वीर", "strength"],
+["Atharv", "अथर्व", "b", "Knowledge of the Vedas", "वेदों का ज्ञान", "wisdom"],
+["Avni", "अवनि", "g", "The earth", "पृथ्वी", "nature"],
+["Badrinath", "बद्रीनाथ", "b", "Lord Vishnu of Badri", "बद्री के भगवान विष्णु", "divine"],
+["Balram", "बलराम", "b", "Elder brother of Lord Krishna", "कृष्ण के बड़े भाई", "divine"],
+["Bani", "बानी", "g", "Speech, voice", "वाणी", "wisdom"],
+["Barkha", "बरखा", "g", "Rain", "वर्षा", "nature"],
+["Basant", "बसंत", "b", "Spring season", "वसंत ऋतु", "nature"],
+["Basanti", "बसंती", "g", "Spring-like, yellow", "वसंत जैसी, पीली", "nature"],
+["Bharat", "भरत", "b", "India; brother of Lord Ram", "भारत; राम के भाई", "divine"],
+["Bhargav", "भार्गव", "b", "Descendant of sage Bhrigu", "ऋषि भृगु के वंशज", "wisdom"],
+["Bhavin", "भाविन", "b", "Existent, living", "विद्यमान, जीवित", "modern"],
+["Bhavna", "भावना", "g", "Feeling, emotion", "भावना", "peace"],
+["Bhavya", "भव्या", "g", "Grand, magnificent", "भव्य, शानदार", "modern"],
+["Bhumi", "भूमि", "g", "The earth", "पृथ्वी", "nature"],
+["Bhuvan", "भुवन", "b", "The world, universe", "संसार, ब्रह्मांड", "nature"],
+["Bina", "बीना", "g", "Musical instrument, veena", "वीणा वाद्य", "peace"],
+["Bindiya", "बिंदिया", "g", "Small bindi", "छोटी बिंदी", "modern"],
+["Birbal", "बीरबल", "b", "Brave and strong", "वीर और बलवान", "strength"],
+["Bodh", "बोध", "b", "Wisdom, understanding", "ज्ञान, समझ", "wisdom"],
+["Brijesh", "बृजेश", "b", "Lord of Braj, Lord Krishna", "ब्रज के स्वामी, कृष्ण", "divine"],
+["Brinda", "बृंदा", "g", "Tulsi plant; Goddess Radha", "तुलसी; देवी राधा", "divine"],
+["Bulbul", "बुलबुल", "g", "Nightingale bird", "बुलबुल पक्षी", "nature"],
+["Chahat", "चाहत", "g", "Desire, love", "इच्छा, प्रेम", "peace"],
+["Chaitanya", "चैतन्य", "b", "Consciousness, spirit", "चेतना", "wisdom"],
+["Chaitra", "चैत्र", "g", "First month of spring", "वसंत का पहला महीना", "nature"],
+["Chanakya", "चाणक्य", "b", "Wise statesman of ancient India", "प्राचीन भारत के विद्वान मंत्री", "wisdom"],
+["Chanchal", "चंचल", "g", "Playful, lively", "चंचल, चुलबुली", "modern"],
+["Chandni", "चाँदनी", "g", "Moonlight", "चाँदनी", "light"],
+["Chandra", "चंद्र", "b", "Moon", "चंद्रमा", "nature"],
+["Charan", "चरण", "b", "Feet of the Lord", "भगवान के चरण", "divine"],
+["Charu", "चारु", "g", "Beautiful", "सुंदर", "modern"],
+["Charvi", "चार्वी", "g", "Beautiful", "सुंदर", "modern"],
+["Chatur", "चतुर", "b", "Clever, smart", "चतुर", "wisdom"],
+["Chetan", "चेतन", "b", "Conscious, alive", "चेतन, सजीव", "wisdom"],
+["Chhavi", "छवि", "g", "Image, beauty", "छवि, शोभा", "modern"],
+["Chhaya", "छाया", "g", "Shade, shadow", "छाया", "nature"],
+["Chinmay", "चिन्मय", "b", "Full of consciousness", "चेतना से पूर्ण", "wisdom"],
+["Chintan", "चिंतन", "b", "Thought, reflection", "विचार, चिंतन", "wisdom"],
+["Chirag", "चिराग", "b", "Lamp, light", "दीपक, प्रकाश", "light"],
+["Chiranjeevi", "चिरंजीवी", "b", "Long-lived", "दीर्घायु", "strength"],
+["Chitra", "चित्रा", "g", "Picture; a star", "चित्र; नक्षत्र", "nature"],
+["Chitrangada", "चित्रांगदा", "g", "Princess of the Mahabharata", "महाभारत की राजकुमारी", "strength"],
+["Daksh", "दक्ष", "b", "Capable, skilled", "योग्य, निपुण", "strength"],
+["Damini", "दामिनी", "g", "Lightning", "बिजली", "light"],
+["Darpan", "दर्पण", "b", "Mirror", "दर्पण, आईना", "modern"],
+["Darsh", "दर्श", "b", "Vision, sight of the divine", "दर्शन, दृष्टि", "divine"],
+["Darshan", "दर्शन", "b", "Vision of the divine", "दर्शन", "divine"],
+["Deepak", "दीपक", "b", "Lamp", "दीपक", "light"],
+["Deepika", "दीपिका", "g", "Small lamp", "छोटा दीपक", "light"],
+["Dev", "देव", "b", "God, divine", "देवता, दिव्य", "divine"],
+["Devesh", "देवेश", "b", "Lord of the gods", "देवताओं के स्वामी", "divine"],
+["Devika", "देविका", "g", "Little goddess", "छोटी देवी", "divine"],
+["Dhara", "धारा", "g", "Stream; the earth", "धारा; पृथ्वी", "nature"],
+["Dharini", "धारिणी", "g", "The earth, supporter", "पृथ्वी, धारण करने वाली", "nature"],
+["Dharmendra", "धर्मेंद्र", "b", "Lord of dharma", "धर्म के स्वामी", "divine"],
+["Dheeraj", "धीरज", "b", "Patience", "धैर्य", "peace"],
+["Dhriti", "धृति", "g", "Courage, patience", "साहस, धैर्य", "strength"],
+["Dhruv", "ध्रुव", "b", "Pole star; firm and steady", "ध्रुव तारा; अटल", "nature"],
+["Diksha", "दीक्षा", "g", "Initiation, blessing", "दीक्षा", "divine"],
+["Divya", "दिव्या", "g", "Divine, heavenly", "दिव्य, स्वर्गीय", "divine"],
+["Diya", "दीया", "g", "Lamp, light", "दीपक, प्रकाश", "light"],
+["Durga", "दुर्गा", "g", "Goddess Durga, the protector", "देवी दुर्गा, रक्षक", "divine"],
+["Ekadant", "एकदंत", "b", "One-toothed, Lord Ganesh", "एक दाँत वाले, गणेश", "divine"],
+["Ekagra", "एकाग्र", "b", "Focused, attentive", "एकाग्र, ध्यानमग्न", "wisdom"],
+["Ekaja", "एकजा", "g", "Goddess Durga", "देवी दुर्गा", "divine"],
+["Ekam", "एकम", "b", "One, unity", "एक, एकता", "peace"],
+["Ekansh", "एकांश", "b", "Whole, complete", "संपूर्ण", "modern"],
+["Ekavali", "एकावली", "g", "Single strand of necklace", "एक लड़ी का हार", "modern"],
+["Eklavya", "एकलव्य", "b", "Devoted disciple of Dronacharya", "द्रोणाचार्य के समर्पित शिष्य", "strength"],
+["Eknath", "एकनाथ", "b", "One lord; saint", "एक स्वामी; संत", "divine"],
+["Ekta", "एकता", "g", "Unity, oneness", "एकता", "peace"],
+["Elina", "एलिना", "g", "Pure, bright", "शुद्ध, उज्ज्वल", "modern"],
+["Esha", "ईशा", "g", "Goddess; desire", "देवी; इच्छा", "divine"],
+["Eshaan", "ईशान", "b", "Lord Shiva", "भगवान शिव", "divine"],
+["Eshani", "ईशानी", "g", "Goddess Parvati", "देवी पार्वती", "divine"],
+["Eshwari", "ईश्वरी", "g", "Goddess", "देवी", "divine"],
+["Fahad", "फ़हद", "b", "Leopard", "तेंदुआ", "strength"],
+["Faisal", "फ़ैसल", "b", "Decisive", "निर्णय लेने वाला", "strength"],
+["Faiyaz", "फ़ैयाज़", "b", "Generous, bountiful", "उदार", "peace"],
+["Faiz", "फ़ैज़", "b", "Grace, abundance", "कृपा, प्रचुरता", "peace"],
+["Faiza", "फ़ाइज़ा", "g", "Victorious", "विजयी", "strength"],
+["Falak", "फलक", "g", "The sky", "आकाश", "nature"],
+["Falguni", "फाल्गुनी", "g", "Born in the month of Phalgun", "फाल्गुन मास में जन्मी", "nature"],
+["Farah", "फ़राह", "g", "Joy, happiness", "खुशी", "peace"],
+["Faraz", "फ़राज़", "b", "Height, ascent", "ऊँचाई", "strength"],
+["Fareeha", "फ़रीहा", "g", "Happy, joyful", "प्रसन्न", "peace"],
+["Farhan", "फ़रहान", "b", "Joyful, happy", "खुश, प्रसन्न", "peace"],
+["Fateh", "फतेह", "b", "Victory", "विजय", "strength"],
+["Fatima", "फ़ातिमा", "g", "Daughter of Prophet Muhammad", "पैगंबर मुहम्मद की पुत्री", "divine"],
+["Firdaus", "फ़िरदौस", "g", "Paradise", "स्वर्ग", "divine"],
+["Firoz", "फ़िरोज़", "b", "Victorious; turquoise", "विजयी; फ़िरोज़ा", "strength"],
+["Fiza", "फ़िज़ा", "g", "Breeze, atmosphere", "हवा, वातावरण", "nature"],
+["Gagan", "गगन", "b", "Sky", "आकाश", "nature"],
+["Ganesh", "गणेश", "b", "Lord Ganesh", "भगवान गणेश", "divine"],
+["Ganga", "गंगा", "g", "Holy river Ganga", "पवित्र गंगा नदी", "nature"],
+["Gargi", "गार्गी", "g", "Learned sage of ancient India", "विदुषी ऋषिका", "wisdom"],
+["Garvit", "गर्वित", "b", "Proud", "गर्वित", "strength"],
+["Gaurav", "गौरव", "b", "Pride, honour", "सम्मान, गर्व", "strength"],
+["Gauri", "गौरी", "g", "Fair; Goddess Parvati", "गोरी; देवी पार्वती", "divine"],
+["Gaurika", "गौरिका", "g", "Goddess Parvati", "देवी पार्वती", "divine"],
+["Gautam", "गौतम", "b", "Gautam Buddha; sage", "गौतम बुद्ध; ऋषि", "wisdom"],
+["Gayatri", "गायत्री", "g", "Sacred mantra; goddess", "पवित्र मंत्र; देवी", "divine"],
+["Geet", "गीत", "g", "Song", "गीत", "peace"],
+["Geeta", "गीता", "g", "Bhagavad Gita; song", "भगवद गीता; गीत", "divine"],
+["Girija", "गिरिजा", "g", "Goddess Parvati, daughter of the mountain", "पर्वत-पुत्री पार्वती", "divine"],
+["Girish", "गिरीश", "b", "Lord of mountains; Lord Shiva", "पर्वतों के स्वामी; शिव", "divine"],
+["Gokul", "गोकुल", "b", "Childhood home of Lord Krishna", "कृष्ण का बाल-धाम", "divine"],
+["Gopal", "गोपाल", "b", "Lord Krishna, protector of cows", "कृष्ण, गायों के रक्षक", "divine"],
+["Govind", "गोविंद", "b", "Lord Krishna", "भगवान कृष्ण", "divine"],
+["Gunjan", "गुंजन", "g", "Humming, buzzing", "गूंज", "nature"],
+["Gurdeep", "गुरदीप", "b", "Lamp of the guru", "गुरु का दीपक", "light"],
+["Gurleen", "गुरलीन", "g", "Absorbed in the guru", "गुरु में लीन", "divine"],
+["Hamsa", "हंसा", "g", "Swan", "हंस", "nature"],
+["Hansika", "हंसिका", "g", "Swan", "हंसिनी", "nature"],
+["Hanuman", "हनुमान", "b", "Lord Hanuman", "भगवान हनुमान", "divine"],
+["Hardik", "हार्दिक", "b", "Heartfelt, sincere", "हृदय से, सच्चा", "peace"],
+["Hari", "हरि", "b", "Lord Vishnu", "भगवान विष्णु", "divine"],
+["Harini", "हरिणी", "g", "Deer", "हिरणी", "nature"],
+["Haripriya", "हरिप्रिया", "g", "Beloved of Hari; Goddess Lakshmi", "हरि की प्रिया; लक्ष्मी", "divine"],
+["Harsh", "हर्ष", "b", "Joy, happiness", "खुशी, आनंद", "peace"],
+["Harsha", "हर्षा", "g", "Joy, happiness", "खुशी", "peace"],
+["Harshit", "हर्षित", "b", "Joyful", "प्रसन्न", "peace"],
+["Harshvardhan", "हर्षवर्धन", "b", "One who increases joy", "खुशी बढ़ाने वाला", "peace"],
+["Heena", "हीना", "g", "Henna", "मेहंदी", "nature"],
+["Heera", "हीरा", "g", "Diamond", "हीरा", "light"],
+["Hemant", "हेमंत", "b", "Winter season", "शीत ऋतु", "nature"],
+["Hemlata", "हेमलता", "g", "Golden creeper", "सुनहरी लता", "nature"],
+["Himani", "हिमानी", "g", "Snow; Goddess Parvati", "बर्फ़; देवी पार्वती", "nature"],
+["Himanshu", "हिमांशु", "b", "Moon", "चंद्रमा", "nature"],
+["Hiranmayi", "हिरण्मयी", "g", "Golden", "सुनहरी", "light"],
+["Hriday", "हृदय", "b", "Heart", "हृदय", "peace"],
+["Hritik", "ऋतिक", "b", "From the heart", "हृदय से", "peace"],
+["Ila", "इला", "g", "Earth; speech", "पृथ्वी; वाणी", "nature"],
+["Ilesh", "इलेश", "b", "Lord of the earth", "पृथ्वी के स्वामी", "nature"],
+["Imran", "इमरान", "b", "Prosperity", "समृद्धि", "peace"],
+["Inaya", "इनाया", "g", "Care, grace", "देखभाल, कृपा", "modern"],
+["Inder", "इंदर", "b", "Lord Indra", "देवराज इंद्र", "divine"],
+["Indira", "इंदिरा", "g", "Goddess Lakshmi", "देवी लक्ष्मी", "divine"],
+["Indra", "इन्द्र", "b", "King of the gods", "देवताओं के राजा", "divine"],
+["Indrajit", "इंद्रजित", "b", "Conqueror of Indra", "इंद्र को जीतने वाला", "strength"],
+["Indraneel", "इंद्रनील", "b", "Sapphire", "नीलम", "nature"],
+["Indrani", "इंद्राणी", "g", "Wife of Indra; goddess", "इंद्र की पत्नी; देवी", "divine"],
+["Indu", "इंदु", "g", "Moon", "चंद्रमा", "nature"],
+["Ipsita", "ईप्सिता", "g", "Desired, cherished", "इच्छित, प्रिय", "peace"],
+["Iqbal", "इक़बाल", "b", "Prosperity, good fortune", "समृद्धि, सौभाग्य", "peace"],
+["Ira", "ईरा", "g", "Earth; Goddess Saraswati", "पृथ्वी; देवी सरस्वती", "divine"],
+["Iravati", "इरावती", "g", "River", "नदी", "nature"],
+["Irfan", "इरफ़ान", "b", "Knowledge, wisdom", "ज्ञान", "wisdom"],
+["Ishita", "ईशिता", "g", "Mastery; a goddess", "श्रेष्ठता; देवी", "divine"],
+["Ishwar", "ईश्वर", "b", "God", "ईश्वर", "divine"],
+["Iva", "ईवा", "g", "Life", "जीवन", "modern"],
+["Jagdish", "जगदीश", "b", "Lord of the universe", "संसार के स्वामी", "divine"],
+["Jahnavi", "जाह्नवी", "g", "River Ganga", "गंगा नदी", "nature"],
+["Jai", "जय", "b", "Victory", "विजय", "strength"],
+["Jamuna", "जमुना", "g", "River Yamuna", "यमुना नदी", "nature"],
+["Janak", "जनक", "b", "Father of Goddess Sita; king", "सीता के पिता; राजा", "divine"],
+["Janaki", "जानकी", "g", "Goddess Sita", "देवी सीता", "divine"],
+["Janvi", "जानवी", "g", "River Ganga", "गंगा नदी", "nature"],
+["Jaswant", "जसवंत", "b", "Glorious", "यशस्वी", "strength"],
+["Jatin", "जतिन", "b", "Ascetic; devotee of Shiva", "तपस्वी; शिव भक्त", "divine"],
+["Jaya", "जया", "g", "Victory", "विजय", "strength"],
+["Jayant", "जयंत", "b", "Victorious", "विजयी", "strength"],
+["Jayanti", "जयंती", "g", "Victorious; goddess", "विजयी; देवी", "divine"],
+["Jayesh", "जयेश", "b", "Lord of victory", "विजय के स्वामी", "strength"],
+["Jeevan", "जीवन", "b", "Life", "जीवन", "peace"],
+["Jeevika", "जीविका", "g", "Livelihood; life", "आजीविका; जीवन", "modern"],
+["Jignesh", "जिग्नेश", "b", "Curious, eager to know", "जिज्ञासु", "wisdom"],
+["Jitendra", "जितेंद्र", "b", "Conqueror of the senses", "इंद्रियों पर विजयी", "strength"],
+["Jiya", "जिया", "g", "Heart, soul", "हृदय, मन", "peace"],
+["Jyoti", "ज्योति", "g", "Light, flame", "प्रकाश, ज्योति", "light"],
+["Jyotsna", "ज्योत्स्ना", "g", "Moonlight", "चाँदनी", "light"],
+["Kabir", "कबीर", "b", "Great saint and poet", "महान संत कवि", "wisdom"],
+["Kailash", "कैलाश", "b", "Sacred mountain, abode of Lord Shiva", "पवित्र पर्वत, शिव का धाम", "nature"],
+["Kajal", "काजल", "g", "Kohl", "काजल", "modern"],
+["Kalpana", "कल्पना", "g", "Imagination", "कल्पना", "wisdom"],
+["Kamal", "कमल", "b", "Lotus", "कमल", "nature"],
+["Kamini", "कामिनी", "g", "Beautiful woman", "सुंदर स्त्री", "modern"],
+["Karan", "करण", "b", "Hero of the Mahabharata", "महाभारत के वीर", "strength"],
+["Karishma", "करिश्मा", "g", "Miracle", "चमत्कार", "modern"],
+["Kashvi", "काश्वी", "g", "Shining, radiant", "चमकती हुई", "light"],
+["Kavita", "कविता", "g", "Poem", "कविता", "wisdom"],
+["Kavya", "काव्या", "g", "Poetry", "कविता", "wisdom"],
+["Keshav", "केशव", "b", "Lord Krishna", "भगवान कृष्ण", "divine"],
+["Ketan", "केतन", "b", "Home; flag", "घर; ध्वज", "peace"],
+["Kian", "कियान", "b", "Grace of God", "ईश्वर की कृपा", "modern"],
+["Kiara", "कियारा", "g", "Bright, famous", "उज्ज्वल, प्रसिद्ध", "modern"],
+["Krisha", "कृषा", "g", "Divine, sacred", "दिव्य, पवित्र", "divine"],
+["Krishna", "कृष्ण", "b", "Lord Krishna", "भगवान कृष्ण", "divine"],
+["Kritika", "कृतिका", "g", "Star cluster (Pleiades)", "कृत्तिका नक्षत्र", "nature"],
+["Kunal", "कुणाल", "b", "Lotus", "कमल", "nature"],
+["Kush", "कुश", "b", "Sacred grass; son of Lord Ram", "पवित्र घास; राम के पुत्र", "divine"],
+["Lajwanti", "लाजवंती", "g", "Shy, modest", "लज्जाशील", "peace"],
+["Laksh", "लक्ष्य", "b", "Aim, goal", "लक्ष्य", "strength"],
+["Lakshman", "लक्ष्मण", "b", "Brother of Lord Ram", "राम के भाई", "divine"],
+["Lakshmi", "लक्ष्मी", "g", "Goddess of wealth and fortune", "धन की देवी", "divine"],
+["Lalan", "लालन", "b", "Nurtured, beloved", "पाला-पोसा, प्रिय", "peace"],
+["Lalit", "ललित", "b", "Beautiful, graceful", "सुंदर", "peace"],
+["Lalita", "ललिता", "g", "Beautiful; goddess", "सुंदर; देवी", "divine"],
+["Lata", "लता", "g", "Creeper, vine", "लता", "nature"],
+["Latika", "लतिका", "g", "Small creeper", "छोटी लता", "nature"],
+["Lav", "लव", "b", "Son of Lord Ram", "राम के पुत्र", "divine"],
+["Lavanya", "लावण्य", "g", "Beauty, grace", "सौंदर्य, लावण्य", "peace"],
+["Lavesh", "लवेश", "b", "God of love", "प्रेम के देवता", "peace"],
+["Leela", "लीला", "g", "Divine play", "दिव्य लीला", "divine"],
+["Leena", "लीना", "g", "Absorbed, devoted", "लीन, समर्पित", "peace"],
+["Lekh", "लेख", "b", "Writing, document", "लेख", "wisdom"],
+["Lekha", "लेखा", "g", "Writing; line", "लेख; रेखा", "wisdom"],
+["Lipika", "लिपिका", "g", "Script, writing", "लिपि", "wisdom"],
+["Lohit", "लोहित", "b", "Red; river", "लाल; नदी", "nature"],
+["Lokendra", "लोकेंद्र", "b", "Lord of the world", "संसार के स्वामी", "divine"],
+["Lokesh", "लोकेश", "b", "Lord of the world", "संसार के स्वामी", "divine"],
+["Madhav", "माधव", "b", "Lord Krishna", "भगवान कृष्ण", "divine"],
+["Madhuri", "माधुरी", "g", "Sweetness", "मधुरता", "peace"],
+["Mahesh", "महेश", "b", "Lord Shiva", "भगवान शिव", "divine"],
+["Mahi", "माही", "g", "The earth", "पृथ्वी", "nature"],
+["Mamta", "ममता", "g", "Mother's love", "माँ का प्रेम", "peace"],
+["Manav", "मानव", "b", "Human being", "मनुष्य", "peace"],
+["Manish", "मनीष", "b", "Lord of the mind", "मन के स्वामी", "wisdom"],
+["Manisha", "मनीषा", "g", "Wisdom, intellect", "बुद्धि", "wisdom"],
+["Manoj", "मनोज", "b", "Born of the mind; Kamdev", "मन से उत्पन्न; कामदेव", "peace"],
+["Manya", "मान्या", "g", "Respected, honoured", "सम्मानित", "modern"],
+["Mayank", "मयंक", "b", "Moon", "चंद्रमा", "nature"],
+["Meenakshi", "मीनाक्षी", "g", "Fish-eyed goddess", "मछली जैसी आँखों वाली देवी", "divine"],
+["Meera", "मीरा", "g", "Devotee of Krishna, saint-poet", "कृष्ण भक्त संत कवयित्री", "divine"],
+["Megha", "मेघा", "g", "Cloud", "बादल", "nature"],
+["Mihir", "मिहिर", "b", "The sun", "सूर्य", "light"],
+["Mohan", "मोहन", "b", "Enchanting; Lord Krishna", "मोहक; कृष्ण", "divine"],
+["Moksh", "मोक्ष", "b", "Liberation, freedom", "मुक्ति, मोक्ष", "wisdom"],
+["Mrinal", "मृणाल", "g", "Lotus stem", "कमल की डंडी", "nature"],
+["Mukesh", "मुकेश", "b", "Lord Shiva", "भगवान शिव", "divine"],
+["Myra", "मायरा", "g", "Beloved, admirable", "प्रिय, प्रशंसनीय", "modern"],
+["Naina", "नैना", "g", "Eyes", "आँखें", "modern"],
+["Nakul", "नकुल", "b", "Handsome", "सुंदर", "strength"],
+["Nalini", "नलिनी", "g", "Lotus", "कमल", "nature"],
+["Naman", "नमन", "b", "Salutation, bow", "प्रणाम", "peace"],
+["Namrata", "नम्रता", "g", "Humility", "विनम्रता", "peace"],
+["Nandini", "नंदिनी", "g", "Daughter; Goddess Durga", "पुत्री; देवी दुर्गा", "divine"],
+["Nandita", "नंदिता", "g", "Joyful, praised", "प्रसन्न; प्रशंसित", "peace"],
+["Narayan", "नारायण", "b", "Lord Vishnu", "भगवान विष्णु", "divine"],
+["Naresh", "नरेश", "b", "King", "राजा", "strength"],
+["Navin", "नवीन", "b", "New, fresh", "नया", "modern"],
+["Navya", "नव्या", "g", "New, young", "नई, युवा", "modern"],
+["Neelam", "नीलम", "g", "Sapphire", "नीलम", "light"],
+["Neeraj", "नीरज", "b", "Lotus, born in water", "कमल", "nature"],
+["Neha", "नेहा", "g", "Love, affection", "प्रेम", "peace"],
+["Nidhi", "निधि", "g", "Treasure", "निधि, खज़ाना", "modern"],
+["Nihal", "निहाल", "b", "Happy, content", "खुश, संतुष्ट", "peace"],
+["Nikhil", "निखिल", "b", "Whole, complete", "संपूर्ण", "modern"],
+["Nilesh", "नीलेश", "b", "Lord Shiva", "भगवान शिव", "divine"],
+["Nishant", "निशांत", "b", "Dawn, end of night", "भोर, रात का अंत", "light"],
+["Nitya", "नित्या", "g", "Eternal, everlasting", "शाश्वत, सदा रहने वाली", "divine"],
+["Oindrila", "ऐन्द्रिला", "g", "Wife of Indra, Shachi", "इंद्र की पत्नी, शची", "divine"],
+["Oishani", "ऐशानी", "g", "Goddess Durga", "देवी दुर्गा", "divine"],
+["Oishi", "ऐशी", "g", "Divine, godly", "दिव्य", "divine"],
+["Ojas", "ओजस", "b", "Radiance, vitality", "तेज, ऊर्जा", "light"],
+["Ojasvi", "ओजस्वी", "g", "Radiant, powerful", "तेजस्वी, शक्तिशाली", "light"],
+["Ojaswini", "ओजस्विनी", "g", "Radiant, powerful", "तेजस्वी", "light"],
+["Om", "ॐ", "b", "Sacred sound of the universe", "ब्रह्मांड की पवित्र ध्वनि", "divine"],
+["Omansh", "ओमांश", "b", "Part of Om", "ॐ का अंश", "divine"],
+["Omesh", "ओमेश", "b", "Lord of Om", "ॐ के स्वामी", "divine"],
+["Omisha", "ओमिशा", "g", "Goddess of the sacred Om", "ॐ की देवी", "modern"],
+["Omkar", "ओंकार", "b", "The sound of Om", "ॐ की ध्वनि", "divine"],
+["Omprakash", "ओमप्रकाश", "b", "Light of Om", "ॐ का प्रकाश", "light"],
+["Oorjit", "ऊर्जित", "b", "Powerful, energetic", "शक्तिशाली, ऊर्जावान", "strength"],
+["Ovi", "ओवी", "g", "Marathi verse form", "मराठी छंद", "wisdom"],
+["Padma", "पद्मा", "g", "Lotus; Goddess Lakshmi", "कमल; देवी लक्ष्मी", "nature"],
+["Pallavi", "पल्लवी", "g", "New leaves", "नई पत्तियाँ", "nature"],
+["Pankaj", "पंकज", "b", "Lotus", "कमल", "nature"],
+["Parag", "पराग", "b", "Pollen", "पराग", "nature"],
+["Pari", "परी", "g", "Fairy", "परी", "modern"],
+["Parth", "पार्थ", "b", "Arjun, son of Pritha", "अर्जुन", "strength"],
+["Parvati", "पार्वती", "g", "Goddess Parvati", "देवी पार्वती", "divine"],
+["Pawan", "पवन", "b", "Wind; Lord Hanuman", "हवा; हनुमान", "nature"],
+["Pihu", "पीहू", "g", "Sweet sound; bird's call", "मीठी ध्वनि; पक्षी की आवाज़", "nature"],
+["Pooja", "पूजा", "g", "Worship", "पूजा", "divine"],
+["Poonam", "पूनम", "g", "Full moon", "पूर्णिमा", "nature"],
+["Prabhat", "प्रभात", "b", "Dawn, morning", "प्रभात, सवेरा", "light"],
+["Prakash", "प्रकाश", "b", "Light", "प्रकाश", "light"],
+["Pramod", "प्रमोद", "b", "Joy, delight", "आनंद", "peace"],
+["Pranav", "प्रणव", "b", "Sacred syllable Om", "पवित्र ॐ", "divine"],
+["Pranjal", "प्रांजल", "b", "Honest, dignified", "ईमानदार, गरिमामय", "wisdom"],
+["Prerana", "प्रेरणा", "g", "Inspiration", "प्रेरणा", "wisdom"],
+["Prisha", "प्रिशा", "g", "Beloved; gift of God", "प्रिय; ईश्वर का उपहार", "modern"],
+["Prithvi", "पृथ्वी", "b", "The earth", "पृथ्वी", "nature"],
+["Priya", "प्रिया", "g", "Beloved, dear", "प्यारी, प्रिय", "peace"],
+["Qadir", "क़ादिर", "b", "Capable, powerful", "समर्थ, शक्तिशाली", "strength"],
+["Qainaat", "क़ायनात", "g", "Universe", "ब्रह्मांड", "nature"],
+["Qais", "क़ैस", "b", "Lover, Majnu", "प्रेमी, मजनू", "peace"],
+["Qamar", "क़मर", "b", "The moon", "चाँद", "nature"],
+["Qasim", "क़ासिम", "b", "Distributor", "बाँटने वाला", "peace"],
+["Qayyum", "क़य्यूम", "b", "Eternal, everlasting", "शाश्वत", "divine"],
+["Qirat", "क़िरात", "g", "Recitation of the Quran", "कुरान का पाठ", "divine"],
+["Qubra", "कुबरा", "g", "Greatest, senior", "सबसे बड़ी", "strength"],
+["Qudsia", "क़ुदसिया", "g", "Holy, sacred", "पवित्र", "divine"],
+["Quratulain", "क़ुर्रतुलऐन", "g", "Comfort of the eyes", "आँखों का सुख", "peace"],
+["Qutub", "क़ुतुब", "b", "Pole star; axis", "ध्रुव तारा; धुरी", "nature"],
+["Radha", "राधा", "g", "Beloved of Lord Krishna", "कृष्ण की प्रिया", "divine"],
+["Raghav", "राघव", "b", "Lord Ram", "भगवान राम", "divine"],
+["Rahul", "राहुल", "b", "Son of Buddha; capable", "बुद्ध के पुत्र; योग्य", "wisdom"],
+["Rajesh", "राजेश", "b", "King of kings", "राजाओं के राजा", "strength"],
+["Rajni", "रजनी", "g", "Night", "रात", "nature"],
+["Rakesh", "राकेश", "b", "Lord of the full moon", "पूर्णिमा के स्वामी", "nature"],
+["Rakhi", "राखी", "g", "Sacred thread", "पवित्र धागा", "peace"],
+["Ramesh", "रमेश", "b", "Lord Vishnu", "भगवान विष्णु", "divine"],
+["Rani", "रानी", "g", "Queen", "रानी", "strength"],
+["Rashmi", "रश्मि", "g", "Ray of light", "प्रकाश की किरण", "light"],
+["Ravi", "रवि", "b", "Sun", "सूर्य", "light"],
+["Rekha", "रेखा", "g", "Line", "रेखा", "modern"],
+["Reyansh", "रेयांश", "b", "Ray of light", "प्रकाश की किरण", "light"],
+["Riddhi", "रिद्धि", "g", "Prosperity, good fortune", "समृद्धि, सौभाग्य", "divine"],
+["Rishi", "ऋषि", "b", "Sage, wise one", "ऋषि, ज्ञानी", "wisdom"],
+["Ritu", "ऋतु", "g", "Season", "ऋतु", "nature"],
+["Riya", "रिया", "g", "Singer, graceful", "गायिका", "modern"],
+["Rohan", "रोहन", "b", "Ascending, rising", "उन्नति, बढ़ता हुआ", "strength"],
+["Rudra", "रुद्र", "b", "Lord Shiva", "भगवान शिव", "divine"],
+["Ruhi", "रूही", "g", "Soul, spiritual", "आत्मा", "peace"],
+["Saanvi", "सानवी", "g", "Goddess Lakshmi", "देवी लक्ष्मी", "divine"],
+["Sachin", "सचिन", "b", "Pure; Lord Shiva", "पवित्र; शिव", "divine"],
+["Sahil", "साहिल", "b", "Shore, coast", "किनारा", "nature"],
+["Sakshi", "साक्षी", "g", "Witness", "साक्षी", "wisdom"],
+["Saloni", "सलोनी", "g", "Beautiful", "सुंदर", "modern"],
+["Samaira", "समायरा", "g", "Protected by God", "ईश्वर द्वारा रक्षित", "modern"],
+["Samarth", "समर्थ", "b", "Capable, powerful", "समर्थ, शक्तिशाली", "strength"],
+["Sameer", "समीर", "b", "Breeze", "हवा", "nature"],
+["Sandhya", "संध्या", "g", "Dusk, evening", "संध्या", "light"],
+["Sanjay", "संजय", "b", "Victorious", "विजयी", "strength"],
+["Sara", "सारा", "g", "Essence, princess", "सार, राजकुमारी", "modern"],
+["Saraswati", "सरस्वती", "g", "Goddess of learning", "विद्या की देवी", "wisdom"],
+["Sarita", "सरिता", "g", "River", "नदी", "nature"],
+["Satvik", "सात्विक", "b", "Pure, virtuous", "पवित्र, सात्विक", "wisdom"],
+["Saurabh", "सौरभ", "b", "Fragrance", "सुगंध", "nature"],
+["Shanaya", "शनाया", "g", "First ray of the sun", "सूर्य की पहली किरण", "light"],
+["Shaurya", "शौर्य", "b", "Bravery, valour", "वीरता, शौर्य", "strength"],
+["Shiv", "शिव", "b", "Lord Shiva; auspicious", "भगवान शिव; शुभ", "divine"],
+["Shivam", "शिवम", "b", "Auspicious; Lord Shiva", "शुभ; शिव", "divine"],
+["Shree", "श्री", "g", "Prosperity; Goddess Lakshmi", "समृद्धि; देवी लक्ष्मी", "divine"],
+["Siddharth", "सिद्धार्थ", "b", "One who has achieved his goal", "लक्ष्य सिद्ध करने वाला", "wisdom"],
+["Siya", "सिया", "g", "Goddess Sita", "देवी सीता", "divine"],
+["Surya", "सूर्य", "b", "The sun", "सूर्य", "light"],
+["Swara", "स्वरा", "g", "Musical note", "सुर, स्वर", "peace"],
+["Tamanna", "तमन्ना", "g", "Wish, desire", "इच्छा", "peace"],
+["Tanay", "तनय", "b", "Son", "पुत्र", "peace"],
+["Tanisha", "तनीषा", "g", "Ambition", "महत्वाकांक्षा", "modern"],
+["Tanvi", "तन्वी", "g", "Delicate, beautiful", "कोमल, सुंदर", "modern"],
+["Tapan", "तपन", "b", "Sun; heat", "सूर्य; ताप", "light"],
+["Tapasi", "तपसी", "g", "Ascetic woman", "तपस्विनी", "divine"],
+["Tara", "तारा", "g", "Star", "तारा", "nature"],
+["Tarak", "तारक", "b", "Star; protector", "तारा; रक्षक", "nature"],
+["Tarang", "तरंग", "b", "Wave", "लहर", "nature"],
+["Tarini", "तारिणी", "g", "Goddess who rescues", "उद्धार करने वाली देवी", "divine"],
+["Tarun", "तरुण", "b", "Young, youthful", "युवा, तरुण", "modern"],
+["Tej", "तेज", "b", "Radiance", "तेज", "light"],
+["Tejal", "तेजल", "g", "Bright, radiant", "तेजस्वी", "light"],
+["Tejas", "तेजस", "b", "Radiance, brilliance", "तेज, चमक", "light"],
+["Thakur", "ठाकुर", "b", "Lord, master", "स्वामी", "strength"],
+["Tilak", "तिलक", "b", "Sacred mark on the forehead", "माथे का पवित्र चिह्न", "divine"],
+["Trisha", "तृषा", "g", "Wish, desire", "इच्छा, तृषा", "modern"],
+["Tulika", "तूलिका", "g", "Paintbrush", "तूलिका, कूची", "wisdom"],
+["Tulsi", "तुलसी", "g", "Sacred basil plant", "पवित्र तुलसी", "nature"],
+["Tushar", "तुषार", "b", "Frost, dew", "पाला, ओस", "nature"],
+["Uday", "उदय", "b", "Sunrise, rising", "सूर्योदय, उदय", "light"],
+["Udit", "उदित", "b", "Risen, awakened", "उदित, जागा हुआ", "light"],
+["Ujjwal", "उज्ज्वल", "b", "Bright", "उज्ज्वल", "light"],
+["Ujjwala", "उज्ज्वला", "g", "Bright, radiant", "उज्ज्वल, चमकती हुई", "light"],
+["Uma", "उमा", "g", "Goddess Parvati", "देवी पार्वती", "divine"],
+["Umang", "उमंग", "b", "Enthusiasm", "उत्साह", "peace"],
+["Umesh", "उमेश", "b", "Lord Shiva, lord of Uma", "शिव, उमा के स्वामी", "divine"],
+["Unmesh", "उन्मेष", "b", "Opening of eyes; awakening", "आँख खुलना; जागरण", "wisdom"],
+["Unnati", "उन्नति", "g", "Progress", "उन्नति", "strength"],
+["Upasana", "उपासना", "g", "Worship", "उपासना", "divine"],
+["Upendra", "उपेंद्र", "b", "Lord Vishnu", "भगवान विष्णु", "divine"],
+["Urja", "ऊर्जा", "g", "Energy", "ऊर्जा", "strength"],
+["Urmila", "उर्मिला", "g", "Wife of Lakshman", "लक्ष्मण की पत्नी", "divine"],
+["Urvashi", "उर्वशी", "g", "Celestial nymph", "अप्सरा", "divine"],
+["Urvi", "उर्वी", "g", "The earth", "पृथ्वी", "nature"],
+["Urvija", "उर्विजा", "g", "Born of the earth; Goddess Sita", "पृथ्वी से जन्मी; सीता", "nature"],
+["Usha", "उषा", "g", "Dawn", "भोर", "light"],
+["Utkarsh", "उत्कर्ष", "b", "Progress, excellence", "उन्नति, उत्कर्ष", "strength"],
+["Utpal", "उत्पल", "b", "Lotus", "कमल", "nature"],
+["Utsav", "उत्सव", "b", "Festival", "उत्सव", "peace"],
+["Vaani", "वाणी", "g", "Speech; Goddess Saraswati", "वाणी; देवी सरस्वती", "wisdom"],
+["Vaidehi", "वैदेही", "g", "Goddess Sita", "देवी सीता", "divine"],
+["Vaishnavi", "वैष्णवी", "g", "Devotee of Vishnu; Goddess Durga", "विष्णु भक्त; देवी दुर्गा", "divine"],
+["Vandana", "वंदना", "g", "Prayer, worship", "वंदना", "divine"],
+["Vanya", "वन्या", "g", "Of the forest; gracious gift", "वन से; कृपापूर्ण उपहार", "nature"],
+["Varad", "वरद", "b", "Giver of boons", "वर देने वाला", "divine"],
+["Vardaan", "वरदान", "b", "Blessing", "वरदान", "divine"],
+["Varsha", "वर्षा", "g", "Rain", "वर्षा", "nature"],
+["Varun", "वरुण", "b", "God of water and oceans", "जल के देवता", "divine"],
+["Vasudha", "वसुधा", "g", "Earth", "पृथ्वी", "nature"],
+["Ved", "वेद", "b", "Sacred knowledge", "पवित्र ज्ञान, वेद", "wisdom"],
+["Veda", "वेदा", "g", "Sacred knowledge", "पवित्र ज्ञान", "wisdom"],
+["Veer", "वीर", "b", "Brave, heroic", "बहादुर, वीर", "strength"],
+["Vidya", "विद्या", "g", "Knowledge, learning", "ज्ञान, विद्या", "wisdom"],
+["Vihaan", "विहान", "b", "Dawn, morning", "भोर, सवेरा", "light"],
+["Vikas", "विकास", "b", "Progress, development", "विकास", "strength"],
+["Vikram", "विक्रम", "b", "Valour, stride", "वीरता", "strength"],
+["Vinita", "विनीता", "g", "Humble", "विनम्र", "peace"],
+["Vishnu", "विष्णु", "b", "Lord Vishnu, the preserver", "भगवान विष्णु, पालनकर्ता", "divine"],
+["Vivaan", "विवान", "b", "Full of life", "जीवन से भरा", "modern"],
+["Wafa", "वफ़ा", "g", "Loyalty, faithfulness", "वफ़ादारी, निष्ठा", "peace"],
+["Wahid", "वाहिद", "b", "Unique, one", "अद्वितीय", "wisdom"],
+["Wahida", "वाहिदा", "g", "Unique", "अद्वितीय", "wisdom"],
+["Wajid", "वाजिद", "b", "Finder, perceiver", "पाने वाला", "wisdom"],
+["Wajida", "वाजिदा", "g", "Finder, perceiver", "पाने वाली", "wisdom"],
+["Wajiha", "वजीहा", "g", "Eminent, distinguished", "प्रतिष्ठित", "strength"],
+["Wali", "वली", "b", "Guardian, saint", "संरक्षक; संत", "divine"],
+["Wania", "वानिया", "g", "Gift of God", "ईश्वर का उपहार", "divine"],
+["Waqar", "वक़ार", "b", "Dignity", "गरिमा", "strength"],
+["Waris", "वारिस", "b", "Heir", "उत्तराधिकारी", "modern"],
+["Warisha", "वारिशा", "g", "Heiress", "उत्तराधिकारिणी", "modern"],
+["Wasim", "वसीम", "b", "Handsome", "सुंदर", "modern"],
+["Xander", "ज़ैंडर", "b", "Defender of the people", "लोगों का रक्षक", "strength"],
+["Xavier", "ज़ेवियर", "b", "New house; Saint Francis Xavier", "नया घर; संत फ्रांसिस ज़ेवियर", "divine"],
+["Xena", "ज़ीना", "g", "Hospitable", "अतिथि-सत्कार करने वाली", "modern"],
+["Xenia", "ज़ेनिया", "g", "Hospitality", "आतिथ्य", "peace"],
+["Yadunandan", "यदुनंदन", "b", "Lord Krishna", "भगवान कृष्ण", "divine"],
+["Yajur", "यजुर", "b", "Yajurveda", "यजुर्वेद", "wisdom"],
+["Yamini", "यामिनी", "g", "Night", "रात", "nature"],
+["Yamuna", "यमुना", "g", "River Yamuna", "यमुना नदी", "nature"],
+["Yash", "यश", "b", "Fame, glory", "प्रसिद्धि, यश", "strength"],
+["Yashasvi", "यशस्वी", "g", "Glorious", "यशस्वी", "modern"],
+["Yashika", "यशिका", "g", "Successful, famous", "सफल, प्रसिद्ध", "modern"],
+["Yashoda", "यशोदा", "g", "Mother of Lord Krishna", "कृष्ण की माँ", "divine"],
+["Yashodhara", "यशोधरा", "g", "Wife of Buddha", "बुद्ध की पत्नी", "wisdom"],
+["Yashraj", "यशराज", "b", "King of fame", "यश का राजा", "strength"],
+["Yashvi", "यशवी", "g", "Famous, glorious", "यशस्वी, प्रसिद्ध", "modern"],
+["Yashwant", "यशवंत", "b", "Glorious", "यशस्वी", "strength"],
+["Yatin", "यतिन", "b", "Ascetic", "तपस्वी", "divine"],
+["Yogendra", "योगेंद्र", "b", "Lord of yoga", "योग के स्वामी", "wisdom"],
+["Yogesh", "योगेश", "b", "Lord of yoga", "योग के स्वामी", "wisdom"],
+["Yogini", "योगिनी", "g", "Female yogi", "योगिनी", "divine"],
+["Yug", "युग", "b", "Era, age", "युग", "modern"],
+["Yukti", "युक्ति", "g", "Idea, strategy", "युक्ति, उपाय", "wisdom"],
+["Yuvan", "युवन", "b", "Youthful", "युवा", "modern"],
+["Yuvika", "युविका", "g", "Young girl", "युवती", "modern"],
+["Zafar", "ज़फ़र", "b", "Victory", "विजय", "strength"],
+["Zahid", "ज़ाहिद", "b", "Ascetic, devout", "तपस्वी", "divine"],
+["Zahira", "ज़ाहिरा", "g", "Bright, shining", "चमकती हुई", "light"],
+["Zahra", "ज़हरा", "g", "Bright, blooming", "उज्ज्वल, खिली हुई", "light"],
+["Zaid", "ज़ैद", "b", "Abundance, growth", "वृद्धि", "peace"],
+["Zain", "ज़ैन", "b", "Beauty, grace", "सौंदर्य", "peace"],
+["Zainab", "ज़ैनब", "g", "Fragrant flower", "सुगंधित फूल", "nature"],
+["Zara", "ज़ारा", "g", "Blooming flower", "खिलता हुआ फूल", "nature"],
+["Zareen", "ज़रीन", "g", "Golden", "सुनहरी", "light"],
+["Zayan", "ज़ायन", "b", "Bright, radiant", "उज्ज्वल", "light"],
+["Zeba", "ज़ेबा", "g", "Beautiful", "सुंदर", "modern"],
+["Zeenat", "ज़ीनत", "g", "Beauty, adornment", "सौंदर्य, सजावट", "modern"],
+["Zeeshan", "ज़ीशान", "b", "Dignity, grandeur", "गरिमा", "strength"],
+["Zorawar", "ज़ोरावर", "b", "Powerful, mighty", "शक्तिशाली", "strength"],
+["Zoya", "ज़ोया", "g", "Life; loving", "जीवन; प्रेमपूर्ण", "peace"],
+["Zubaida", "ज़ुबैदा", "g", "Excellent, finest", "श्रेष्ठ", "modern"],
+["Zubair", "ज़ुबैर", "b", "Strong, wise", "शक्तिशाली, बुद्धिमान", "strength"]
+];
+var THEMES = [
+  ["all","All meanings"],
+  ["divine","God & Divine · दिव्य"],
+  ["nature","Nature · प्रकृति"],
+  ["light","Light · प्रकाश"],
+  ["strength","Strength · शक्ति"],
+  ["peace","Peace & Love · शांति"],
+  ["wisdom","Wisdom · ज्ञान"],
+  ["modern","Modern · आधुनिक"]
+];
+var RASHIS = [
+  ["Mesha","मेष","Aries",["Chu","Che","Cho","La","Li","Lu","Le","Lo","A"]],
+  ["Vrishabha","वृषभ","Taurus",["I","U","E","Va","Vi","Vu","Ve","Vo"]],
+  ["Mithuna","मिथुन","Gemini",["Ka","Ki","Ku","Gha","Chha","Ke","Ko","Ha"]],
+  ["Karka","कर्क","Cancer",["Hi","Hu","He","Ho","Da","Di","Du","De","Do"]],
+  ["Simha","सिंह","Leo",["Ma","Mi","Mu","Me","Mo","Ta","Ti","Tu","Te"]],
+  ["Kanya","कन्या","Virgo",["To","Pa","Pi","Pu","Sha","Na","Tha","Pe","Po"]],
+  ["Tula","तुला","Libra",["Ra","Ri","Ru","Re","Ro","Ta","Ti","Tu","Te"]],
+  ["Vrishchika","वृश्चिक","Scorpio",["To","Na","Ni","Nu","Ne","No","Ya","Yi","Yu"]],
+  ["Dhanu","धनु","Sagittarius",["Ye","Yo","Bha","Bhi","Bhu","Dha","Pha","Bhe"]],
+  ["Makara","मकर","Capricorn",["Bho","Ja","Ji","Khi","Khu","Khe","Kho","Ga","Gi"]],
+  ["Kumbha","कुंभ","Aquarius",["Gu","Ge","Go","Sa","Si","Su","Se","So","Da"]],
+  ["Meena","मीन","Pisces",["Di","Du","Tha","Jha","Na","De","Do","Cha","Chi"]]
+];
+
+var state = { gender:"all", theme:"all", letter:"all", query:"", sort:"az", favOnly:false, shown:24 };
+var favourites = {}; /* name -> true, this visit only */
+
+var grid = document.getElementById("grid");
+var emptyBox = document.getElementById("empty");
+var emptyText = document.getElementById("empty-text");
+var moreBtn = document.getElementById("more-btn");
+var filterNote = document.getElementById("filter-note");
+var toast = document.getElementById("toast");
+var toastTimer = null;
+
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+
+function showToast(msg){
+  toast.textContent = msg;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2600);
+}
+
+var ICON_HEART = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.3 3.5 6.4 5.7 4.5 8.2 4.5c1.6 0 3 .8 3.8 2.1.8-1.3 2.2-2.1 3.8-2.1 2.5 0 4.7 1.9 4.7 4.8 0 3.9-3.5 7.2-8.5 11.2z"/></svg>';
+var ICON_SPEAKER = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5H4z" fill="currentColor" stroke="none"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18 6.5a8 8 0 0 1 0 11"/></svg>';
+var ICON_COPY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>';
+var ICON_SHARE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>';
+
+function themeLabel(key){
+  for (var i=0;i<THEMES.length;i++){ if (THEMES[i][0]===key) return THEMES[i][1].split(" · ")[0]; }
+  return key;
+}
+
+function filtered(){
+  var q = state.query.trim().toLowerCase();
+  var list = NAMES.filter(function(n){
+    if (state.gender!=="all" && n[2]!==state.gender[0]) return false;
+    if (state.theme!=="all" && n[5]!==state.theme) return false;
+    if (state.letter!=="all" && n[0].charAt(0).toUpperCase()!==state.letter) return false;
+    if (state.favOnly && !favourites[n[0]]) return false;
+    if (q){
+      var hay = (n[0]+" "+n[1]+" "+n[3]+" "+n[4]).toLowerCase();
+      if (hay.indexOf(q)===-1) return false;
+    }
+    return true;
+  });
+  list.sort(function(a,b){
+    if (state.sort==="short") return a[0].length-b[0].length || a[0].localeCompare(b[0]);
+    if (state.sort==="long") return b[0].length-a[0].length || a[0].localeCompare(b[0]);
+    return a[0].localeCompare(b[0]);
+  });
+  return list;
+}
+
+function shareText(n){
+  return n[0]+" ("+n[1]+") — "+(n[2]==="b"?"Baby boy":"Baby girl")+" name\n"+
+         "Meaning: "+n[3]+"\nअर्थ: "+n[4];
+}
+
+function cardHtml(n){
+  var boy = n[2]==="b";
+  var fav = !!favourites[n[0]];
+  return '<article class="card '+(boy?"boy":"girl")+'">'+
+    '<div class="card-top"><div><h3>'+esc(n[0])+'</h3>'+
+    '<div class="hindi" lang="hi">'+esc(n[1])+'</div></div>'+
+    '<span class="badge '+(boy?"boy":"girl")+'">'+(boy?"Boy · लड़का":"Girl · लड़की")+'</span></div>'+
+    '<p class="meaning-en">'+esc(n[3])+'</p>'+
+    '<p class="meaning-hi" lang="hi">अर्थ: '+esc(n[4])+'</p>'+
+    '<span class="theme-tag">'+esc(themeLabel(n[5]))+'</span>'+
+    '<div class="card-actions">'+
+      '<button type="button" class="icon-btn fav" data-act="fav" data-name="'+esc(n[0])+'" aria-pressed="'+fav+'" aria-label="Shortlist '+esc(n[0])+'">'+ICON_HEART+(fav?"Shortlisted":"Shortlist")+'</button>'+
+      '<button type="button" class="icon-btn" data-act="speak" data-name="'+esc(n[0])+'" aria-label="Listen to '+esc(n[0])+'">'+ICON_SPEAKER+'Listen</button>'+
+      '<button type="button" class="icon-btn wa" data-act="wa" data-name="'+esc(n[0])+'" aria-label="Share '+esc(n[0])+' on WhatsApp">'+ICON_SHARE+'WhatsApp</button>'+
+      '<button type="button" class="icon-btn" data-act="copy" data-name="'+esc(n[0])+'" aria-label="Copy '+esc(n[0])+'">'+ICON_COPY+'Copy</button>'+
+    '</div></article>';
+}
+
+function describeFilters(count){
+  var parts = [];
+  parts.push(state.gender==="all" ? "all names" : (state.gender==="boy" ? "boy names" : "girl names"));
+  if (state.letter!=="all") parts.push("starting with "+state.letter);
+  if (state.theme!=="all") parts.push("theme: "+themeLabel(state.theme));
+  if (state.query.trim()) parts.push('matching "'+state.query.trim()+'"');
+  if (state.favOnly) parts.push("from your shortlist");
+  return "Showing <b>"+count+"</b> "+parts.join(", ")+".";
+}
+
+function render(){
+  var list = filtered();
+  var visible = list.slice(0, state.shown);
+  grid.innerHTML = visible.map(cardHtml).join("");
+  emptyBox.hidden = list.length!==0;
+  if (list.length===0){
+    emptyText.textContent = state.favOnly
+      ? "Your shortlist is empty here. Tap the heart on any name to add it."
+      : "Try a different letter, meaning or spelling — for example, search \"light\" or \"प्रकाश\".";
+  }
+  moreBtn.hidden = list.length<=state.shown;
+  if (!moreBtn.hidden) moreBtn.textContent = "Show more names ("+(list.length-state.shown)+" remaining)";
+  filterNote.innerHTML = describeFilters(list.length)+
+    ' <button type="button" class="clear-btn" id="clear-filters">Clear all filters</button>';
+  document.getElementById("clear-filters").addEventListener("click", clearFilters);
+  updateShortlistBar();
+  if (typeof prefetchVisible === "function") prefetchVisible(visible);
+}
+
+function resetShown(){ state.shown = 24; }
+
+function clearFilters(){
+  state.gender="all"; state.theme="all"; state.letter="all"; state.query=""; state.favOnly=false;
+  document.getElementById("search").value="";
+  document.getElementById("fav-only").setAttribute("aria-pressed","false");
+  syncPressed("[data-gender]","gender",state.gender);
+  syncPressed("[data-theme]","theme",state.theme);
+  syncPressed("[data-letter]","letter",state.letter);
+  resetShown(); render();
+}
+
+function syncPressed(selector, key, value){
+  var els = document.querySelectorAll(selector);
+  for (var i=0;i<els.length;i++){
+    els[i].setAttribute("aria-pressed", els[i].getAttribute("data-"+key)===value ? "true" : "false");
+  }
+}
+
+function findName(name){
+  for (var i=0;i<NAMES.length;i++){ if (NAMES[i][0]===name) return NAMES[i]; }
+  return null;
+}
+
+/* Pronunciation clips are recorded files shipped with the page
+   (assets/audio-v3/<name>.mp3), so Listen works on every phone —
+   no dependence on a Hindi voice being installed on the device.
+   Each clip says only the name itself, slowly and clearly.
+
+   Playback uses the Web Audio API, NOT an <audio> element.
+   The previous single-<audio>-element design swapped `src` and
+   called play() immediately; on Kartik's phone play() started
+   before the new src had loaded, so the PREVIOUS name's buffered
+   clip sounded on each tap and the tapped name only became ready
+   by the next tap (one-tap lag: tap 2nd name -> silence/wrong,
+   tap 3rd name -> 2nd name sounds).
+
+   Here identity is guaranteed structurally:
+   - Every clip is fetched and decoded into an AudioBuffer cached
+     under its own name; a tap can only ever start the buffer
+     stored under the tapped name. There is no shared element
+     whose buffered contents could belong to another name.
+   - On tap, any currently sounding source is stopped
+     synchronously, before any async loading, so a previous clip
+     can never sound after a new tap.
+   - If the tapped buffer is not decoded yet, nothing sounds
+     until that exact name's buffer is ready; a generation token
+     makes a superseded tap's late-arriving buffer a no-op, so
+     rapid sequence taps stay correct and error-free.
+   - "Listening: ..." is shown only when that name's buffer
+     actually starts. Visible names are pre-decoded after the
+     first Listen tap (and on pointerdown) so sequence taps are
+     instant as well as correct. */
+var audioCtx = null;
+var bufferCache = {};    /* name -> decoded AudioBuffer for that name */
+var bufferOrder = [];    /* cache keys, oldest first, for eviction */
+var pendingBuffers = {}; /* name -> in-flight load promise */
+var currentSource = null;
+var playingName = null;
+var pendingName = null;
+var playToken = 0;
+var prefetchSeq = 0;
+/* Verification log: one entry per clip that ACTUALLY started,
+   appended in startBuffer() at source.start() time. Lets a test
+   prove started-clip identity per tap, not just toast text. */
+window.__startedClips = [];
+
+function clipFile(name){ return name.toLowerCase() + ".mp3"; }
+
+function ensureAudioCtx(){
+  if (!audioCtx){
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    try { audioCtx = new AC(); } catch(e){ return null; }
+  }
+  if (audioCtx.state === "suspended" || audioCtx.state === "interrupted"){
+    var r = audioCtx.resume();
+    if (r && r.catch) r.catch(function(){});
+  }
+  return audioCtx;
+}
+
+function decodeClip(arrayBuffer){
+  return new Promise(function(resolve, reject){
+    var settled = false;
+    function ok(buf){ if (!settled){ settled = true; resolve(buf); } }
+    function bad(err){ if (!settled){ settled = true; reject(err || new Error("decode failed")); } }
+    try {
+      var p = audioCtx.decodeAudioData(arrayBuffer, ok, bad);
+      if (p && p.then) p.then(ok, bad);
+    } catch(e){ bad(e); }
+  });
+}
+
+function loadBuffer(name){
+  if (bufferCache[name]) return Promise.resolve(bufferCache[name]);
+  if (pendingBuffers[name]) return pendingBuffers[name];
+  if (!ensureAudioCtx() || !window.fetch){
+    return Promise.reject(new Error("Web Audio unavailable"));
+  }
+  var url = "assets/audio-v3/" + clipFile(name);
+  var promise = fetch(url).then(function(res){
+    if (!res.ok) throw new Error("clip fetch failed: " + res.status);
+    return res.arrayBuffer();
+  }).then(decodeClip).then(function(buffer){
+    delete pendingBuffers[name];
+    bufferCache[name] = buffer;
+    bufferOrder.push(name);
+    while (bufferOrder.length > 80){
+      var oldest = bufferOrder.shift();
+      if (oldest !== playingName && oldest !== pendingName) delete bufferCache[oldest];
+    }
+    return buffer;
+  }, function(err){
+    delete pendingBuffers[name];
+    throw err;
+  });
+  pendingBuffers[name] = promise;
+  return promise;
+}
+
+function stopCurrentSource(){
+  if (currentSource){
+    var src = currentSource;
+    currentSource = null;
+    playingName = null;
+    try { src.onended = null; } catch(e){}
+    try { src.stop(); } catch(e){}
+    try { src.disconnect(); } catch(e){}
+  }
+}
+
+function startBuffer(state, buffer){
+  if (state.token !== playToken) return; /* superseded tap: never sound */
+  stopCurrentSource();
+  var source = audioCtx.createBufferSource();
+  source.buffer = buffer; /* the buffer cached under state.name only */
+  source.connect(audioCtx.destination);
+  source.onended = function(){
+    if (currentSource === source){ currentSource = null; playingName = null; }
+  };
+  currentSource = source;
+  playingName = state.name;
+  pendingName = null;
+  source.start(0);
+  window.__startedClips.push({ name: state.name, file: state.file });
+  document.body.setAttribute("data-last-started-clip", state.file);
+  showToast("Listening: " + state.name + " \u00b7 " + state.hindi);
+}
+
+function speakName(n){
+  var tappedName = n[0];
+  /* Tapping the name that is sounding (or still loading) stops it. */
+  if ((playingName === tappedName && currentSource) || pendingName === tappedName){
+    playToken++;
+    pendingName = null;
+    stopCurrentSource();
+    showToast("Stopped.");
+    return;
+  }
+  var state = { token: ++playToken, name: tappedName, hindi: n[1],
+                file: clipFile(tappedName) };
+  /* Stop the previous clip NOW, synchronously, before any loading:
+     after this line the only sound that can start is this tap's. */
+  stopCurrentSource();
+  pendingName = tappedName;
+  if (!ensureAudioCtx()){
+    pendingName = null;
+    showToast("Sound could not play \u2014 please tap Listen again.");
+    return;
+  }
+  if (bufferCache[tappedName]){
+    startBuffer(state, bufferCache[tappedName]);
+    return;
+  }
+  var retried = false;
+  (function attempt(){
+    loadBuffer(tappedName).then(function(buffer){
+      startBuffer(state, buffer);
+    }, function(){
+      if (state.token !== playToken) return; /* stale tap: stay silent */
+      if (!retried){ retried = true; attempt(); return; }
+      pendingName = null;
+      showToast("Sound could not play \u2014 please tap Listen again.");
+    });
+  })();
+}
+
+/* Warm the cache: on pointerdown (just before the click) and, once
+   audio is unlocked, for the names currently on screen, so tapping
+   down a list plays each name instantly. Prefetch failures are
+   silent; a real tap retries and reports only its own failure. */
+function prefetchName(n){
+  if (n) loadBuffer(n[0]).catch(function(){});
+}
+function prefetchVisible(visible){
+  if (!audioCtx) return; /* wait until first Listen unlocks audio */
+  var seq = ++prefetchSeq;
+  var i = 0;
+  (function next(){
+    if (seq !== prefetchSeq || i >= visible.length) return;
+    var name = visible[i++][0];
+    if (bufferCache[name]){ next(); return; }
+    loadBuffer(name).then(next, next);
+  })();
+}
+
+function copyText(text, doneMsg){
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); showToast(doneMsg); }
+    catch(e){ showToast("Copy failed — please copy manually."); }
+    document.body.removeChild(ta);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){ showToast(doneMsg); }, fallback);
+  } else fallback();
+}
+
+function openWhatsApp(text){
+  window.open("https://wa.me/?text="+encodeURIComponent(text), "_blank", "noopener");
+}
+
+/* ----- Shortlist ----- */
+var bar = document.getElementById("shortlist-bar");
+function shortlistNames(){
+  return NAMES.filter(function(n){ return favourites[n[0]]; })
+              .sort(function(a,b){ return a[0].localeCompare(b[0]); });
+}
+function updateShortlistBar(){
+  var list = shortlistNames();
+  bar.classList.toggle("show", list.length>0);
+  document.getElementById("shortlist-count").textContent =
+    list.length + (list.length===1 ? " name shortlisted" : " names shortlisted");
+}
+function shortlistText(){
+  var list = shortlistNames();
+  var lines = ["Our baby name shortlist · हमारे पसंदीदा नाम", ""];
+  list.forEach(function(n,i){ lines.push((i+1)+". "+shareText(n)); lines.push(""); });
+  lines.push("Which one do you like most? · आपको कौन-सा सबसे अच्छा लगा?");
+  return lines.join("\n");
+}
+document.getElementById("shortlist-view").addEventListener("click", function(){
+  state.favOnly = true;
+  document.getElementById("fav-only").setAttribute("aria-pressed","true");
+  resetShown(); render();
+  document.getElementById("names").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("shortlist-wa").addEventListener("click", function(){
+  if (shortlistNames().length) openWhatsApp(shortlistText());
+});
+document.getElementById("shortlist-copy").addEventListener("click", function(){
+  if (shortlistNames().length) copyText(shortlistText(), "Shortlist copied.");
+});
+
+/* ----- Card actions ----- */
+grid.addEventListener("pointerdown", function(ev){
+  var btn = ev.target.closest ? ev.target.closest('[data-act="speak"]') : null;
+  if (btn) prefetchName(findName(btn.getAttribute("data-name")));
+});
+grid.addEventListener("click", function(ev){
+  var btn = ev.target.closest ? ev.target.closest("[data-act]") : null;
+  if (!btn) return;
+  var n = findName(btn.getAttribute("data-name"));
+  if (!n) return;
+  var act = btn.getAttribute("data-act");
+  if (act==="fav"){
+    if (favourites[n[0]]){ delete favourites[n[0]]; showToast(n[0]+" removed from shortlist."); }
+    else { favourites[n[0]] = true; showToast(n[0]+" added to your shortlist."); }
+    render();
+  } else if (act==="speak"){ speakName(n); }
+  else if (act==="wa"){ openWhatsApp("We liked this baby name:\n\n"+shareText(n)+"\n\nWhat do you think?"); }
+  else if (act==="copy"){ copyText(shareText(n), n[0]+" copied."); }
+});
+
+/* ----- Controls ----- */
+document.getElementById("search").addEventListener("input", function(ev){
+  state.query = ev.target.value; resetShown(); render();
+});
+var genderBtns = document.querySelectorAll("[data-gender]");
+genderBtns.forEach(function(b){
+  b.addEventListener("click", function(){
+    state.gender = b.getAttribute("data-gender");
+    syncPressed("[data-gender]","gender",state.gender);
+    resetShown(); render();
+  });
+});
+var themeRow = document.getElementById("theme-row");
+themeRow.innerHTML = THEMES.map(function(t){
+  return '<button type="button" class="chip" data-theme="'+t[0]+'" aria-pressed="'+(t[0]==="all")+'">'+esc(t[1])+'</button>';
+}).join("");
+themeRow.addEventListener("click", function(ev){
+  var b = ev.target.closest ? ev.target.closest("[data-theme]") : null;
+  if (!b) return;
+  state.theme = b.getAttribute("data-theme");
+  syncPressed("[data-theme]","theme",state.theme);
+  resetShown(); render();
+});
+var letterRow = document.getElementById("letter-row");
+var lettersHtml = '<button type="button" class="chip all" data-letter="all" aria-pressed="true">All letters</button>';
+for (var c=65;c<=90;c++){
+  var L = String.fromCharCode(c);
+  var letterCount = NAMES.filter(function(n){ return n[0].charAt(0).toUpperCase()===L; }).length;
+  lettersHtml += '<button type="button" class="chip" data-letter="'+L+'" aria-pressed="false" '+
+    'aria-label="Names starting with '+L+', '+letterCount+(letterCount===1?" name":" names")+'">'+
+    L+'<small>'+letterCount+(letterCount===1?" name":" names")+'</small></button>';
+}
+letterRow.innerHTML = lettersHtml;
+function setLetter(L){
+  state.letter = L;
+  syncPressed("[data-letter]","letter",state.letter);
+  resetShown(); render();
+}
+letterRow.addEventListener("click", function(ev){
+  var b = ev.target.closest ? ev.target.closest("[data-letter]") : null;
+  if (b) setLetter(b.getAttribute("data-letter"));
+});
+document.getElementById("sort").addEventListener("change", function(ev){
+  state.sort = ev.target.value; resetShown(); render();
+});
+document.getElementById("fav-only").addEventListener("click", function(ev){
+  state.favOnly = !state.favOnly;
+  ev.currentTarget.setAttribute("aria-pressed", String(state.favOnly));
+  resetShown(); render();
+});
+moreBtn.addEventListener("click", function(){ state.shown += 24; render(); });
+document.getElementById("empty-clear").addEventListener("click", clearFilters);
+document.getElementById("surprise-btn").addEventListener("click", function(){
+  var n = NAMES[Math.floor(Math.random()*NAMES.length)];
+  clearFilters();
+  state.query = n[0];
+  document.getElementById("search").value = n[0];
+  resetShown(); render();
+  showToast("How about "+n[0]+" ("+n[1]+") — "+n[3]+"?");
+  document.getElementById("names").scrollIntoView({behavior:"smooth"});
+});
+
+/* ----- Rashi helper ----- */
+var rashiGrid = document.getElementById("rashi-grid");
+var rashiPanel = document.getElementById("rashi-panel");
+rashiGrid.innerHTML = RASHIS.map(function(r,i){
+  return '<button type="button" class="rashi-btn" data-rashi="'+i+'" aria-pressed="false">'+
+    '<b>'+esc(r[0])+' · <span lang="hi">'+esc(r[1])+'</span></b><span>'+esc(r[2])+'</span></button>';
+}).join("");
+rashiGrid.addEventListener("click", function(ev){
+  var b = ev.target.closest ? ev.target.closest("[data-rashi]") : null;
+  if (!b) return;
+  var idx = Number(b.getAttribute("data-rashi"));
+  var r = RASHIS[idx];
+  var btns = rashiGrid.querySelectorAll("[data-rashi]");
+  btns.forEach(function(x){ x.setAttribute("aria-pressed", String(x===b)); });
+  var startLetters = [];
+  r[3].forEach(function(s){
+    var first = s.charAt(0).toUpperCase();
+    if (startLetters.indexOf(first)===-1) startLetters.push(first);
+  });
+  rashiPanel.hidden = false;
+  rashiPanel.innerHTML =
+    '<h3>'+esc(r[0])+' rashi <span lang="hi">('+esc(r[1])+' राशि)</span> — '+esc(r[2])+'</h3>'+
+    '<p>Names for this rashi traditionally begin with these sounds:</p>'+
+    '<div class="syllables">'+r[3].map(function(s){ return '<span>'+esc(s)+'</span>'; }).join("")+'</div>'+
+    '<p style="margin-top:16px">Tap a starting letter to see matching names:</p>'+
+    '<div class="chip-row">'+startLetters.map(function(L){
+      var count = NAMES.filter(function(n){ return n[0].charAt(0).toUpperCase()===L; }).length;
+      return '<button type="button" class="chip" data-rashi-letter="'+L+'">'+L+' ('+count+' names)</button>';
+    }).join("")+'</div>';
+  rashiPanel.scrollIntoView({behavior:"smooth", block:"nearest"});
+});
+rashiPanel.addEventListener("click", function(ev){
+  var b = ev.target.closest ? ev.target.closest("[data-rashi-letter]") : null;
+  if (!b) return;
+  clearFilters();
+  setLetter(b.getAttribute("data-rashi-letter"));
+  document.getElementById("names").scrollIntoView({behavior:"smooth"});
+});
+
+/* ----- Stats & first render ----- */
+var boys = NAMES.filter(function(n){ return n[2]==="b"; }).length;
+document.getElementById("stat-total").textContent = NAMES.length;
+document.getElementById("stat-boy").textContent = boys;
+document.getElementById("stat-girl").textContent = NAMES.length - boys;
+render();
+</script>
+</body>
+</html>
